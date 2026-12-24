@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1">
+ <trk><name>Morning run</name><trkseg>
+  <trkpt lat="-6.9000" lon="109.6700"><ele>12</ele><time>2026-01-01T00:00:00Z</time></trkpt>
+  <trkpt lat="-6.9010" lon="109.6710"><ele>13</ele><time>2026-01-01T00:01:00Z</time></trkpt>
+  <trkpt lat="-6.9020" lon="109.6720"><ele>14</ele><time>2026-01-01T00:02:00Z</time></trkpt>
+ </trkseg></trk>
+</gpx>
